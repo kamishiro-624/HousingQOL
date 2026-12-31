@@ -8,7 +8,7 @@ const mainConfig = new DefaultConfig("HousingQOL", "data/settings.json");
 mainConfig.addSwitch({
   configName: "autoUpdToggle",
   title: "Auto Updater",
-  description: "Per the request of the CT mods, this module has been disabled. If you want to use it, uncomment the code in autoUpdater.js, otherwise leave it as is.",
+  description: "Per the request of the CT mods, this module has been disabled if you have installed from their website. If you want to use it, uncomment the code in autoUpdater.js, otherwise leave it as is.",
   category: "General",
   value: true
 });
