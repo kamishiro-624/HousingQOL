@@ -4,10 +4,11 @@ import DefaultConfig from "../Amaterasu/core/DefaultConfig";
 const mainConfig = new DefaultConfig("HousingQOL", "data/settings.json");
 
   // Auto Updater
+  // Automatically updates your version of HousingQOL when new releases are published. Use /hqolupdate to manually check for updates.
 mainConfig.addSwitch({
   configName: "autoUpdToggle",
   title: "Auto Updater",
-  description: "Automatically updates your version of HousingQOL when new releases are published. Use /hqolupdate to manually check for updates.",
+  description: "Per the request of the CT mods, this module has been disabled. If you want to use it, uncomment the code in autoUpdater.js, otherwise leave it as is.",
   category: "General",
   value: true
 });
@@ -507,6 +508,41 @@ mainConfig.addSwitch({
   value: false
 });
 
+mainConfig.addSwitch({
+  configName: "listPlayers",
+  title: "List Rendered Players",
+  description: "Lists other players within render distance.",
+  category: "Miscellaneous",
+  value: false
+});
+
+mainConfig.addMultiCheckbox({
+    configName: "listPlayersConfig",
+    title: "Additional Data",
+    description: "Add more informaton to the rendered player list. (You can scroll in the menu.)",
+    category: "Miscellaneous",
+    placeHolder: "View Options",
+
+    options: [
+      {
+        title: "Coordinates",
+        configName: "plrListPos",
+        value: true
+      }, {
+        title: "Distance",
+        configName: "plrListDistance",
+        value: false
+      }, {
+        title: "Held Item",
+        configName: "plrListHeldItem",
+        value: false
+      }
+    ],
+
+    shouldShow(data) {
+      return data.listPlayers;
+    }
+});
 
 const settings = new Settings("HousingQOL", mainConfig, "data/ColorScheme.json");
 

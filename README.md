@@ -4,7 +4,7 @@ This module is still in development, so please report any bugs in the issues sec
 
 ## How to Download
 
-### EASY METHOD: THIS WORKS NOW!
+### EASY METHOD: VERIFICATION PENDING; THIS WILL NOT WORK YET
 1. Download the ChatTriggers mod [here](https://chattriggers.com/)
 2. Run the command `/ct import HousingQOL` in game.<br>
 **The release on ChatTriggers may not always be updated, but the auto updater should ensure that you are always running on the latest version. Check for updates by running `/hqolupdate` in chat.**
@@ -58,6 +58,8 @@ This module is still in development, so please report any bugs in the issues sec
   - WIP and very bad
 - Player Finder (/hloc, /hlocate, /hlocateplayer)
   - Draw a tracer to player
+- Rendered Player List
+  - Shows name, ping, distance, and held item name
 - Coming soon...
 
 ## How to Configure and Use
