@@ -60,6 +60,8 @@ This module is still in development, so please report any bugs in the issues sec
   - Draw a tracer to player
 - Rendered Player List
   - Shows name, ping, distance, and held item name
+- Search Container (Chest)
+  - Searches for a string in the name or lore of items within a chest.
 - Coming soon...
 
 ## How to Configure and Use

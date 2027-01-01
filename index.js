@@ -16,6 +16,7 @@ import "./modules/nbtLogger";
 import "./modules/botHider";
 import "./commands/plrFinder";
 import "./modules/listPlayers";
+import "./modules/guiSearch";
 
 import "./autoUpdate";
 

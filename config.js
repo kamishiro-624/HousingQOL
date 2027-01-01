@@ -544,6 +544,27 @@ mainConfig.addMultiCheckbox({
     }
 });
 
+mainConfig.addTextInput({
+  configName: "listPlayersBgOpacity",
+  title: "Background Opacity",
+  description: "Set opacity for background of the player list. (0-255)",
+  category: "General",
+  value: "",
+  placeHolder: "70",
+
+  shouldShow(data) {
+    return data.listPlayers;
+  }
+});
+
+mainConfig.addSwitch({
+  configName: "searchCont",
+  title: "Search Container",
+  description: "Searches for a string within the name and lore of items in a chest.",
+  category: "General",
+  value: false
+});
+
 const settings = new Settings("HousingQOL", mainConfig, "data/ColorScheme.json");
 
 settings.onCloseGui(() => settings.configsClass._saveToFile());

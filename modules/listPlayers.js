@@ -35,9 +35,10 @@ function drawBg() {
     if (!settings.settings.listPlayers) return;
 
     const pad = 5;
+    const bgOpacity = settings.settings.listPlayersBgOpacity !== "" ? settings.settings.listPlayersBgOpacity : 70;
 
     Renderer.drawRect(
-        Renderer.BLACK,
+            Renderer.color(0, 0, 0, bgOpacity),
         playerListDisplay.getRenderX() - pad, // left
         playerListDisplay.getRenderY() - pad, // top
         playerListDisplay.getWidth() + (pad * 3), // right
